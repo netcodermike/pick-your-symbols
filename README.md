@@ -25,3 +25,5 @@ Inspired by Michael John Harris’s graduate proseminar, *On the Existence of Tr
 ## Verify
 
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
+
+The initial target list follows board size until you edit it. **Find feasible set** loads a set backed by a full transversal on the current board when one exists.
